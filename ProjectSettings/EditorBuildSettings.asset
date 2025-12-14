@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MenuAwal.unity
+    guid: a5cba47a1a116624bb422da608a74e83
+  - enabled: 1
+    path: Assets/Scenes/MenuLogin.unity
+    guid: 04e2ef7922440aa478f460222436bd94
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: f4f247601a6b561499a37841d18b3062
+  - enabled: 1
+    path: Assets/Scenes/ScoreTotal.unity
+    guid: 047307f5e3cc4db4282bb02bd5681739
+  - enabled: 1
+    path: Assets/Scenes/PecahanMenu.unity
+    guid: 8bef9003a29b450418bcd69104ea69b0
+  - enabled: 1
+    path: Assets/Scenes/1Menu+-.unity
+    guid: 0933b0e4d9e8a454a8150d3f7cecb745
+  - enabled: 1
+    path: Assets/Scenes/Materi+-.unity
+    guid: a67f9cfd063824849ae811659374ec51
+  - enabled: 1
+    path: Assets/Scenes/GamePecahan+-.unity
+    guid: bbd26dd156f78e24fb2481154755f8c2
+  - enabled: 1
+    path: Assets/Scenes/2MenuKali.unity
+    guid: 00439e3e1e04ec4438777a8baf0d9bfc
+  - enabled: 1
+    path: Assets/Scenes/Materix.unity
+    guid: d86503368a372da49adedc1e88d6d745
+  - enabled: 1
+    path: Assets/Scenes/GamePerkalian.unity
+    guid: e05655285fc0e6a4bb3660b9bf4e1e92
+  - enabled: 1
+    path: Assets/Scenes/MenuPembagian.unity
+    guid: 1a211a86ceb758042ae90d5196b5dee2
+  - enabled: 1
+    path: Assets/Scenes/MateriPembagian.unity
+    guid: 86d5f16971948074dba3326f3530a78d
+  - enabled: 1
+    path: Assets/Scenes/GamePembagian.unity
+    guid: 0f543b13a8ed2444a97d07768209d5df
+  - enabled: 1
+    path: Assets/Scenes/MenuCampuran.unity
+    guid: 4c502f21bf717d2499e0a18f192e627f
+  - enabled: 1
+    path: Assets/Scenes/MateriCampuran.unity
+    guid: 8458817413fe84646bc77eacd9a1d3e5
+  - enabled: 1
+    path: Assets/Scenes/GameCampuran.unity
+    guid: 2a8fbb3b8c943ca4c98d97003a95f161
+  - enabled: 1
+    path: Assets/Scenes/MenuDesimal.unity
+    guid: ef4c9b533f8e56d448567fc64867d540
+  - enabled: 1
+    path: Assets/Scenes/MateriDesimal.unity
+    guid: 6571d3e7ab25f9545932d1161553585a
+  - enabled: 1
+    path: Assets/Scenes/GameDesimal.unity
+    guid: 29e89900e9d2653448a7bfa15864ff47
+  - enabled: 1
+    path: Assets/Scenes/BangunMenu.unity
+    guid: 2223392c0609bce4bb7014f57277a07d
+  - enabled: 1
+    path: Assets/Scenes/1MenuBangun.unity
+    guid: 39173cec18ca1ac438cec75a8665eaec
+  - enabled: 1
+    path: Assets/Scenes/VideoBangunRuang.unity
+    guid: e8f0e2cc433df654c95b090266e197f3
+  - enabled: 1
+    path: Assets/Scenes/MenuSusunKubus.unity
+    guid: 193e762083c0f6d48b1eaf23342b2990
+  - enabled: 1
+    path: Assets/Scenes/VideoKubusBalok.unity
+    guid: 7f78d0db531f9f44bbef00b4737f7ba4
+  - enabled: 1
+    path: Assets/Scenes/ArCamera3.unity
+    guid: 38ed7d9988d5d3c4c8ba491ecef26f5e
+  - enabled: 1
+    path: Assets/Scenes/MenuSusunKubus2.unity
+    guid: 43a7dacb0a692a84e8ee6763ab6e87a3
+  - enabled: 1
+    path: Assets/Scenes/SusunKubus3D.unity
+    guid: a78bfcb5e09339348b23738b3205367f
+  - enabled: 1
+    path: Assets/Scenes/GameJumlahBangun.unity
+    guid: c1fdb4fb6b148ad46b9f5e549baede9c
+  - enabled: 1
+    path: Assets/Scenes/GameVisualisasiSpasial.unity
+    guid: 6d3d4e09c2866ee4dad27c04a3d679bb
+  - enabled: 1
+    path: Assets/Scenes/GameBangunDasar1.unity
+    guid: 8fb0e90d8bcac864ba38eeddd2729f4a
+  m_configObjects: {}
